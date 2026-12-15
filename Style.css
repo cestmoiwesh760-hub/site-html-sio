@@ -1,0 +1,76 @@
+body {
+    background-color: rgb(24, 127, 158);
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: rgb(21, 83, 13);
+    text-align: center;
+}
+
+p {
+    color: black;
+    font-size: 18px;
+}
+
+nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav a {
+    margin: 0 10px;
+    color: rgb(7, 1, 53);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgb(27, 155, 214);
+    margin: 15px 0;
+}
+
+th, td {
+    border: 1px solid rgb(0, 0, 0);
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: hsl(229, 72%, 19%);
+    color: white;
+}
+
+.galerie {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.galerie figure {
+    background-color: rgb(19, 70, 95);
+    padding: 10px;
+    margin: 0;
+    text-align: center;
+}
+
+.galerie img {
+    max-width: 250px;
+  
+}
+
+.galerie figcaption {
+    font-size: 14px;
+    margin-top: 5px;
+}
+.logo {
+    margin: 0 auto -10px 0;
+    width: 120px;
+}

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Participer - Association Loutra</title>
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="Style.css">
+
+    <style>
+        body {
+            background-color: #187f9e;
+            color: #16394b;
+            font-family: Arial, sans-serif;
+        }
+
+        h1, h2 {
+            color: #15530d;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        h1 { font-size: clamp(2rem, 5vw, 3rem); }
+        h2 { font-size: 1.5rem; }
+
+        .marque {
+            display: inline-flex;
+            align-items: center;
+            gap: .75rem;
+            color: white;
+            font-weight: bold;
+        }
+
+        .marque:hover { color: white; }
+
+        .marque img {
+            width: 75px;
+            height: 75px;
+            object-fit: contain;
+        }
+
+        .nav-pills {
+            background: #f4fbfc;
+            padding: .35rem;
+            border-radius: .5rem;
+        }
+
+        nav .nav-link {
+            color: #16394b;
+            margin: 0;
+        }
+
+        nav .nav-link.active,
+        .btn-success {
+            background-color: #15530d;
+            border-color: #15530d;
+            color: white;
+        }
+
+        .panneau {
+            background: #f4fbfc;
+            padding: clamp(1rem, 4vw, 2rem);
+            margin-bottom: 1.25rem;
+            border-radius: .75rem;
+        }
+
+        .introduction { background: #e6f6f3; }
+        .portrait { max-width: min(100%, 230px); }
+        .figure-caption { color: #16394b; }
+
+        .table { background: white; }
+
+        .table th, .table td {
+            text-align: left;
+            border: 1px solid #c8e1e7;
+        }
+
+        .table thead th {
+            background: #16394b;
+            color: white;
+        }
+
+        .table tbody th {
+            background: transparent;
+            color: inherit;
+        }
+
+        #recapitulatif:not(:empty) {
+            border-left: 4px solid #15530d;
+            background: #e6f6f3;
+            padding: .75rem;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+<header class="container pt-3">
+    <a class="marque mb-3" href="index.html">
+        <img src="Loutra.png" alt="">
+        <span>Les Loutres Heureuses</span>
+    </a>
+
+    <!-- 1. Navigation Bootstrap, Web 7 p. 7 -->
+    <nav aria-label="Navigation principale">
+        <ul class="nav nav-pills">
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="Photo.html">Photo</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="Projet.html">Projet</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active" href="Participer.html"
+                   aria-current="page">Participer</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="panneau introduction" aria-labelledby="titre">
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <h1 id="titre">Participer avec Loutra</h1>
+                <p>Rejoins les bénévoles de Loutra pour prendre soin des
+                   rivières et faire découvrir les loutres aux habitants.</p>
+
+                <!-- 2. Bouton Bootstrap, Web 7 p. 3–4 -->
+                <a class="btn btn-success" href="#mission">
+                    Choisir une mission
+                </a>
+            </div>
+
+            <div class="col-md-4 text-center mt-4 mt-md-0">
+                <!-- 3. Image et figure Bootstrap, Web 7 p. 3 -->
+                <figure class="figure mb-0">
+                    <img src="OIPloutre.jfif"
+                         class="figure-img img-fluid rounded portrait"
+                         alt="Une loutre en costume et cravate">
+                    <figcaption class="figure-caption">
+                        La mascotte de Loutra
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section class="panneau" aria-labelledby="missions">
+        <h2 id="missions">Les missions bénévoles</h2>
+
+        <!-- 4. Tableau Bootstrap, Web 7 p. 1 -->
+        <div class="table-responsive">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th scope="col">Mission</th>
+                        <th scope="col">Ce que tu peux faire</th>
+                        <th scope="col">Lieu</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Nettoyer les berges</th>
+                        <td>Ramasser et trier les déchets.</td>
+                        <td>Berges de la Garonne</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Sensibiliser à la protection des loutres</th>
+                        <td>Préparer des supports et aider à animer un atelier.</td>
+                        <td>Écoles</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Informer les promeneurs</th>
+                        <td>Aider à préparer des panneaux sur l’habitat des loutres.</td>
+                        <td>Sentiers le long des rivières</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <a href="Projet.html#planning">Voir le calendrier prévisionnel</a>
+    </section>
+
+    <div class="row">
+        <section class="col-lg-5" aria-labelledby="equipement">
+            <div class="panneau">
+                <h2 id="equipement">À prévoir pour un nettoyage</h2>
+
+                <!-- 5. Liste Bootstrap, Web 7 p. 4 -->
+                <ul class="list-group">
+                    <li class="list-group-item">Des gants de protection</li>
+                    <li class="list-group-item">Des chaussures fermées</li>
+                    <li class="list-group-item">
+                        Une gourde et des vêtements adaptés à la météo
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="col-lg-7" aria-labelledby="choix">
+            <div class="panneau">
+                <h2 id="choix">Ton choix de mission</h2>
+                <p id="mode-demo">Ce formulaire de démonstration affiche
+                    ton choix sur cette page sans l’envoyer.</p>
+
+                <!-- 6. Formulaire Bootstrap, Web 7 p. 5–6 -->
+                <form id="formulaire" aria-describedby="mode-demo">
+                    <div class="form-group">
+                        <label for="mission">Mission souhaitée</label>
+                        <select id="mission" class="form-control" required>
+                            <option value="">Choisis une mission</option>
+                            <option>Nettoyer les berges</option>
+                            <option>Sensibiliser à la protection des loutres</option>
+                            <option>Informer les promeneurs</option>
+                        </select>
+                    </div>
+
+                    <fieldset class="form-group">
+                        <legend class="h6">Disponibilités</legend>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox"
+                                   id="semaine" value="En semaine">
+                            <label class="form-check-label" for="semaine">
+                                En semaine
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox"
+                                   id="week-end" value="Le week-end">
+                            <label class="form-check-label" for="week-end">
+                                Le week-end
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <button class="btn btn-success" type="submit" disabled>
+                        Afficher mon choix
+                    </button>
+                </form>
+
+                <noscript>
+                    <p class="mt-3 mb-0">Active JavaScript pour afficher ton choix.</p>
+                </noscript>
+                <div id="recapitulatif" role="status"></div>
+            </div>
+        </section>
+    </div>
+</main>
+
+<script>
+    const formulaire = document.querySelector('#formulaire');
+    const mission = document.querySelector('#mission');
+    const recapitulatif = document.querySelector('#recapitulatif');
+
+    formulaire.addEventListener('submit', (event) => {
+        event.preventDefault();
+
+        const disponibilites = Array.from(
+            formulaire.querySelectorAll('input[type="checkbox"]:checked'),
+            (caseCochee) => caseCochee.value
+        );
+        const texteDisponibilites = disponibilites.join(', ') || 'À préciser';
+
+        recapitulatif.textContent =
+            `Mission choisie : ${mission.value}. Disponibilités : ${texteDisponibilites}.`;
+    });
+
+    formulaire.addEventListener('change', () => {
+        recapitulatif.textContent = '';
+    });
+
+    formulaire.querySelector('button[type="submit"]').disabled = false;
+</script>
+</body>
+</html>
