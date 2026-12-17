@@ -2,32 +2,33 @@
 <html lang="fr">
 <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Photos - Association Loutra</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Style.css">
 </head>
 
 <body>
-<header>
-<img src="Loutra.png" alt="Logo Les Loutres Heureuses" class="logo">
-<h1>Photos associatives de la communauté</h1>
+<header class="container">
+    <a class="marque" href="index.html">
+        <img src="Loutra.png" alt="">
+        Les Loutres Heureuses
+    </a>
+    <nav class="nav nav-pills" aria-label="Navigation principale">
+        <a class="nav-link" href="index.html">Accueil</a>
+        <a class="nav-link active" href="Photo.html" aria-current="page">Photo</a>
+        <a class="nav-link" href="Projet.html">Projet</a>
+        <a class="nav-link" href="Participer.html">Participer</a>
+    </nav>
 </header>
 
-<nav>
-    <a href="index.html">Accueil</a>
-    <a href="Photo.html">Photo</a>
-    <a href="Projet.html">Projet</a>
-	<a href="Participer.html">Participer</a>
-</nav>
-
-<main>
-<div class="galerie">
-
-<figure>
-<img src="OIPloutre.jfif" alt="Loutre observée près de la rivière">
-<figcaption>Une loutre photographiée lors d'une sortie</figcaption>
-</figure>
-
-</div>
+<main class="container">
+    <div class="panneau introduction avec-photo">
+        <h1>Photos associatives de la communauté</h1>
+        <figure>
+            <img src="OIPloutre.jfif" alt="Loutre observée près de la rivière">
+            <figcaption>Une loutre photographiée lors d'une sortie</figcaption>
+        </figure>
+    </div>
 </main>
 
 </body>

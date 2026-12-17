@@ -2,99 +2,94 @@
 <html lang="fr">
 <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Association Loutra</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Style.css">
 </head>
 
 <body>
-<header>
-<img src="Loutra.png" alt="Logo Les Loutres Heureuses" class="logo">
-<h1>Les Loutres Heureuses</h1>
+<header class="container">
+    <a class="marque" href="index.html">
+        <img src="Loutra.png" alt="">
+        Les Loutres Heureuses
+    </a>
+    <nav class="nav nav-pills" aria-label="Navigation principale">
+        <a class="nav-link active" href="index.html" aria-current="page">Accueil</a>
+        <a class="nav-link" href="Photo.html">Photo</a>
+        <a class="nav-link" href="Projet.html">Projet</a>
+        <a class="nav-link" href="Participer.html">Participer</a>
+    </nav>
 </header>
 
-<nav>
-    <a href="index.html">Accueil</a>
-    <a href="Photo.html">Photo</a>
-    <a href="Projet.html">Projet</a>
-	<a href="Participer.html">Participer</a>
-</nav>
+<main class="container">
+    <section class="panneau introduction" id="accueil">
+        <h1>Bienvenue</h1>
+        <p>Notre association a pour objectif de protéger les loutres et leur environnement.</p>
+    </section>
 
-<main>
-<section id="accueil">
-<h2>Bienvenue</h2>
-<p>Notre association a pour objectif de protéger les loutres
-et leur environnement.</p>
-</section>
+    <div class="colonnes">
+        <section class="panneau" id="association">
+            <h2>Mon association</h2>
+            <p>Je suis une personne qui veut aider les loutres à vivre dans de bonnes conditions.</p>
 
-<section id="association">
-<h2>Mon association</h2>
-<p>Je suis une personne qui veut aider les loutres à vivre dans de bonnes conditions.</p>
+            <h3>Mes objectifs</h3>
+            <ul>
+                <li>Protéger les loutres</li>
+                <li>Nettoyer les rivières</li>
+                <li>Protéger leur habitat</li>
+                <li>Sensibiliser les personnes</li>
+                <li>Veiller à leur bonne alimentation</li>
+            </ul>
+        </section>
 
-<h3>Mes objectifs</h3>
-<ul>
-<li>Protéger les loutres</li>
-<li>Nettoyer les rivières</li>
-<li>Protéger leur habitat</li>
-<li>Sensibiliser les personnes</li>
-<li>Veiller à leur bonne alimentation</li>
-</ul>
-</section>
+        <section class="panneau" id="actions">
+            <h2>Nos actions</h2>
+            <h3>Nettoyage des rivières</h3>
+            <p>Nous organisons des journées pour ramasser les déchets dans les endroits où vivent les loutres.</p>
 
-<section id="actions">
-<h2>Nos actions</h2>
+            <h3>Protection des loutres</h3>
+            <p>Nous informons les habitants sur les dangers qui peuvent menacer les loutres.</p>
 
-<h3>Nettoyage des rivières</h3>
-<p>
-Nous organisons des journées pour ramasser les déchets
-dans les endroits où vivent les loutres.
-</p>
+            <h3>Faire connaître les loutres</h3>
+            <p>Nous expliquons pourquoi les loutres sont importantes pour la nature.</p>
+        </section>
+    </div>
 
-<h3>Protection des loutres</h3>
-<p>
-Nous informons les habitants sur les dangers qui peuvent
-menacer les loutres.
-</p>
-
-<h3>Faire connaître les loutres</h3>
-<p>
-Nous expliquons pourquoi les loutres sont importantes
-pour la nature.
-</p>
-</section>
-
-<section id="chiffres">
-<h2>Nos actions en chiffres</h2>
-<table>
-<thead>
-<tr>
-<th>Année</th>
-<th>Journées de nettoyage</th>
-<th>Bénévoles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>2024</td>
-<td>4</td>
-<td>15</td>
-</tr>
-<tr>
-<td>2025</td>
-<td>7</td>
-<td>28</td>
-</tr>
-<tr>
-<td>2026</td>
-<td>10</td>
-<td>40</td>
-</tr>
-</tbody>
-</table>
-</section>
+    <section class="panneau" id="chiffres">
+        <h2>Nos actions en chiffres</h2>
+        <div class="table-responsive">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Année</th>
+                        <th>Journées de nettoyage</th>
+                        <th>Bénévoles</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2024</td>
+                        <td>4</td>
+                        <td>15</td>
+                    </tr>
+                    <tr>
+                        <td>2025</td>
+                        <td>7</td>
+                        <td>28</td>
+                    </tr>
+                    <tr>
+                        <td>2026</td>
+                        <td>10</td>
+                        <td>40</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
 </main>
 
 <footer>
-<p><small>Crédit : CestMoiWesh</small></p>
+    <p><small>Crédit : CestMoiWesh</small></p>
 </footer>
 </body>
 </html>

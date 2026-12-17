@@ -1,76 +1,247 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
-    background-color: rgb(24, 127, 158);
+    margin: 0;
+    background-color: #187f9e;
+    color: #16394b;
     font-family: Arial, sans-serif;
+    line-height: 1.5;
 }
 
-h1 {
-    color: rgb(21, 83, 13);
-    text-align: center;
+.container {
+    max-width: 1140px;
+    margin: auto;
+    padding: 0 15px;
 }
 
-p {
-    color: black;
-    font-size: 18px;
-}
-
-nav {
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-nav a {
-    margin: 0 10px;
-    color: rgb(7, 1, 53);
-    text-decoration: none;
-    font-weight: bold;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-    background-color: rgb(27, 155, 214);
+.marque {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
     margin: 15px 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
 }
 
-th, td {
-    border: 1px solid rgb(0, 0, 0);
-    padding: 8px;
-    text-align: center;
-}
-
-th {
-    background-color: hsl(229, 72%, 19%);
+.marque:hover {
     color: white;
 }
 
-.galerie {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-    justify-content: center;
+.marque img {
+    width: 80px;
 }
 
-.galerie figure {
-    background-color: rgb(19, 70, 95);
-    padding: 10px;
-    margin: 0;
+.nav-pills {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 6px;
+    margin-bottom: 20px;
+    background-color: #f4fbfc;
+    border-radius: 8px;
+}
+
+.nav-pills .nav-link {
+    padding: 8px 16px;
+    border-radius: 5px;
+    color: #16394b;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    background-color: #d7edee;
+}
+
+.nav-pills .nav-link.active, .btn-success {
+    background-color: #15530d;
+    border-color: #15530d;
+    color: white;
+}
+
+.panneau {
+    background-color: #f4fbfc;
+    padding: 32px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+}
+
+.introduction {
+    background-color: #e6f6f3;
+}
+
+h1, h2 {
+    color: #15530d;
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 0 0 12px;
+}
+
+h1 {
+    font-size: 48px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h3 {
+    font-size: 19px;
+    margin: 18px 0 4px;
+}
+
+p {
+    font-size: 18px;
+    margin: 0 0 16px;
+}
+
+.panneau > :last-child {
+    margin-bottom: 0;
+}
+
+ul {
+    padding-left: 22px;
+    line-height: 2;
+}
+
+.colonnes, .avec-photo {
+    display: flex;
+    gap: 20px;
+}
+
+.colonnes section {
+    flex: 1;
+    min-width: 0;
+}
+
+.avec-photo {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.avec-photo div {
+    max-width: 650px;
+}
+
+figure {
+    margin: 0 auto;
     text-align: center;
 }
 
-.galerie img {
-    max-width: 250px;
-  
+figure img {
+    width: 380px;
+    max-width: 100%;
+    border-radius: 8px;
 }
 
-.galerie figcaption {
-    font-size: 14px;
-    margin-top: 5px;
+.portrait {
+    width: 230px;
 }
-.logo {
-    margin: 0 auto -10px 0;
-    width: 120px;
+
+figcaption, .figure-caption {
+    font-size: 14px;
+    color: #16394b;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    margin-bottom: 16px;
+}
+
+.table {
+    width: 100%;
+    margin-bottom: 0;
+    border-collapse: collapse;
+    background-color: white;
+    color: #16394b;
+}
+
+.table th, .table td {
+    border: 1px solid #c8e1e7;
+    padding: 12px;
+    text-align: left;
+}
+
+thead {
+    background-color: #16394b;
+    color: white;
+}
+
+.table-striped tbody tr:nth-child(odd) {
+    background-color: #eef5f6;
+}
+
+main a {
+    color: #15530d;
+    text-decoration: underline;
+}
+
+.btn {
+    display: inline-block;
+    padding: 7px 14px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.form-control {
+    width: 100%;
+    padding: 6px;
+    font-size: 16px;
+}
+
+.form-group {
+    margin: 0 0 16px;
+}
+
+#recapitulatif:not(:empty) {
+    border-left: 4px solid #15530d;
+    background-color: #e6f6f3;
+    padding: 12px;
+    margin-top: 16px;
+}
+
+footer {
+    color: white;
+    text-align: center;
+}
+
+@media (max-width: 760px) {
+    .marque {
+        font-size: 17px;
+        gap: 5px;
+    }
+
+    .colonnes, .avec-photo {
+        display: block;
+    }
+
+    .panneau {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .nav-pills .nav-link {
+        flex: 1;
+        padding: 8px 4px;
+    }
+
+    .avec-photo figure {
+        display: block;
+        margin-top: 20px;
+    }
+
+    .table th, .table td {
+        padding: 6px;
+        font-size: 14px;
+    }
 }
